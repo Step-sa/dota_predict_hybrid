@@ -1,0 +1,8 @@
+test_matches/
+model
+model.txt
+test/
+config/settings.py
+__pycache__/
+saved_models/
+catboost_info/
